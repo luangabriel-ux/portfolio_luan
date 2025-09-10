@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - Previsão do Tempo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Weather App</h1>
+            <p>Previsão do tempo em tempo real</p>
+        </header>
+
+        <main class="main">
+            <div class="search-container">
+                <input type="text" id="cityInput" placeholder="Digite o nome da cidade..." class="search-input">
+                <button id="searchBtn" class="search-btn">Buscar</button>
+            </div>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Carregando...</p>
+            </div>
+
+            <div id="error" class="error hidden">
+                <p>Cidade não encontrada. Tente novamente.</p>
+            </div>
+
+            <div id="weatherCard" class="weather-card hidden">
+                <div class="weather-header">
+                    <h2 id="cityName"></h2>
+                    <p id="currentDate"></p>
+                </div>
+
+                <div class="weather-main">
+                    <div class="temperature">
+                        <span id="temp"></span>
+                        <div class="weather-icon">
+                            <img id="weatherIcon" src="" alt="Weather Icon">
+                        </div>
+                    </div>
+                    <div class="weather-description">
+                        <p id="description"></p>
+                        <p id="feelsLike"></p>
+                    </div>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail-item">
+                        <span class="detail-label">Umidade</span>
+                        <span id="humidity" class="detail-value"></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Vento</span>
+                        <span id="windSpeed" class="detail-value"></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Pressão</span>
+                        <span id="pressure" class="detail-value"></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Visibilidade</span>
+                        <span id="visibility" class="detail-value"></span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
